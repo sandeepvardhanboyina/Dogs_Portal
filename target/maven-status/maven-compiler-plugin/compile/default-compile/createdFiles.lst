@@ -1,0 +1,3 @@
+com\dogportal\DogPortalApplication.class
+com\dogportal\model\Dog.class
+com\dogportal\controller\DogController.class

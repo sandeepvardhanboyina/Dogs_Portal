@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dog Breeds Portal</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Dog Breeds Portal</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="grid">
+            <div class="card" th:each="dog : ${dogs}">
+                <div class="card-image">
+                    <img th:src="${dog.imageUrl}" th:alt="${dog.name}">
+                </div>
+                <div class="card-content">
+                    <h2 th:text="${dog.name}">Dog Name</h2>
+                    <p th:text="${dog.description}">Description goes here.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Dog Breeds Portal. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,8 @@
+version: '3.8'
+services:
+  dog-portal:
+    build: .
+    container_name: dog-portal
+    ports:
+      - "3020:3020"
+    restart: always
